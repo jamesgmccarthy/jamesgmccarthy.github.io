@@ -1,0 +1,4 @@
+# Settings shared by every blog post
+toc: true
+toc-location: left
+title-block-banner: false

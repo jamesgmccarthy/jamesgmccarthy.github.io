@@ -1,0 +1,12 @@
+---
+title: "CV"
+---
+
+<!-- Replace cv.pdf in the repo root with your latest LaTeX build; this page picks it up. -->
+[Download PDF](cv.pdf){.btn .btn-outline-primary .btn-sm download="James-McCarthy-CV.pdf"}
+
+```{=html}
+<object data="cv.pdf" type="application/pdf" class="cv-embed">
+  <p>Your browser can't show the PDF here. <a href="cv.pdf">Open the CV</a> instead.</p>
+</object>
+```

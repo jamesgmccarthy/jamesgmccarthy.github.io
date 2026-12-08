@@ -1,0 +1,40 @@
+---
+title: "James McCarthy"
+subtitle: "Researcher"   # TODO(James): your role / affiliation
+image: assets/photo.png  # TODO(James): replace with your photo (square works best)
+about:
+  template: trestles
+  image-shape: round
+  image-width: 12em
+  links:
+    # - icon: envelope              # TODO(James): uncomment and add a public email
+    #   text: Email
+    #   href: mailto:you@example.com
+    - icon: github
+      text: GitHub
+      href: https://github.com/jamesgmccarthy
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=G62Eg0gAAAAJ
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/   # TODO(James): your LinkedIn URL
+listing:
+  id: recent-posts
+  contents: blog/posts
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description, reading-time]
+  date-format: "D MMMM YYYY"
+---
+
+<!-- TODO(James): replace this intro with your own two or three sentences. -->
+I'm a researcher working on *[your field]*. This is where I keep my
+[papers](papers.qmd), my [CV](cv.qmd) and occasional [notes](blog/index.qmd)
+on what I'm working on.
+
+## Recent posts
+
+::: {#recent-posts}
+:::
