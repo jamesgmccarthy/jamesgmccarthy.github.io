@@ -1,0 +1,23 @@
+---
+title: "James McCarthy"
+listing:
+  id: recent-posts
+  contents: blog/posts
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description, reading-time]
+  date-format: "D MMMM YYYY"
+---
+
+<!-- TODO(James): replace this intro with your own two or three sentences. -->
+I'm a researcher working on *[your field]*. This is where I keep my
+[papers](papers.qmd), my [CV](cv.qmd) and occasional [notes](blog/index.qmd)
+on what I'm working on.
+
+[Email](mailto:you@example.com){.home-links} · [GitHub](https://github.com/jamesgmccarthy) · [Google Scholar](#) · [ORCID](#)
+
+## Recent posts
+
+::: {#recent-posts}
+:::

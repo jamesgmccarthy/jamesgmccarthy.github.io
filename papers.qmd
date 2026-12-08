@@ -1,0 +1,11 @@
+---
+title: "Papers"
+listing:
+  id: papers
+  contents: papers.yml
+  template: papers.ejs
+  sort: "year desc"
+---
+
+::: {#papers}
+:::

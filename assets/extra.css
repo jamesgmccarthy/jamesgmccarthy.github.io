@@ -1,0 +1,12 @@
+/* Papers list */
+.paper { margin: 0 0 2rem 0; }
+.paper-title { font-family: "Source Sans 3", sans-serif; font-weight: 600; font-size: 1.1rem; margin: 0; }
+.paper-meta { color: #666; font-size: 0.9rem; margin: 0.1rem 0 0.4rem 0; }
+.paper-desc { margin: 0 0 0.4rem 0; }
+.paper-links a {
+  display: inline-block; font-family: "Source Sans 3", sans-serif; font-size: 0.75rem;
+  border: 1px solid #ccc; border-radius: 3px; padding: 0 0.45rem; margin-right: 0.3rem;
+  text-decoration: none; color: #333;
+}
+.paper-links a:hover { border-color: #1f5fa8; color: #1f5fa8; }
+.home-links a { margin-right: 1rem; font-family: "Source Sans 3", sans-serif; }

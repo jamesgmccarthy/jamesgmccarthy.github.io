@@ -1,0 +1,17 @@
+```{=html}
+<div class="papers">
+<% for (const item of items) { %>
+  <div class="paper">
+    <p class="paper-title"><%= item.title %></p>
+    <p class="paper-meta"><%- String(item.authors || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>') %><% if (item.venue) { %> · <em><%= item.venue %></em><% } %><% if (item.year) { %>, <%= item.year %><% } %></p>
+    <% if (item.description) { %><p class="paper-desc"><%= item.description %></p><% } %>
+    <p class="paper-links">
+      <% if (item.pdf) { %><a href="<%- item.pdf %>">PDF</a><% } %>
+      <% if (item.arxiv) { %><a href="<%- item.arxiv %>">arXiv</a><% } %>
+      <% if (item.code) { %><a href="<%- item.code %>">Code</a><% } %>
+      <% if (item.bibtex) { %><a href="<%- item.bibtex %>">BibTeX</a><% } %>
+    </p>
+  </div>
+<% } %>
+</div>
+```

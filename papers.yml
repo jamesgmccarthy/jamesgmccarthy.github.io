@@ -1,0 +1,19 @@
+# One entry per paper, newest first. Every field except title is optional.
+# TODO(James): replace these placeholder entries with your real papers.
+- title: "Placeholder: Title of Your Most Recent Paper"
+  authors: "A. Coauthor, **J. McCarthy**, B. Coauthor"
+  venue: "Conference or Journal Name"
+  year: 2026
+  description: >
+    Two to four plain-language sentences on what the paper does and why it
+    matters. Written for a curious reader, not a reviewer.
+  pdf: "#"
+  arxiv: "#"
+  code: "#"
+- title: "Placeholder: An Earlier Paper"
+  authors: "**J. McCarthy**, C. Coauthor"
+  venue: "Workshop Name"
+  year: 2024
+  description: >
+    A short summary of the main idea and result.
+  pdf: "#"

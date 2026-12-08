@@ -1,0 +1,18 @@
+---
+title: "CV"
+---
+
+<!-- TODO(James): add cv.pdf to the repo root and fill in the sections below. -->
+[Download PDF](cv.pdf){.btn .btn-outline-dark .btn-sm}
+
+## Education
+
+**PhD, Subject** · University · 20XX–20XX
+
+## Experience
+
+**Role** · Organisation · 20XX–present
+
+## Selected publications
+
+See [Papers](papers.qmd).

@@ -1,0 +1,47 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+$body-bg: #ffffff;
+$body-color: #1a1a1a;
+$link-color: #1f5fa8;           // accent: muted blue (easy to change)
+$link-decoration: none;
+$link-hover-decoration: underline;
+$font-family-serif: "Crimson Pro", Georgia, serif;
+$font-family-sans-serif: "Source Sans 3", system-ui, sans-serif;
+$font-family-monospace: "JetBrains Mono", Menlo, monospace;
+$font-family-base: $font-family-serif;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+$font-size-root: 20px;
+$line-height-base: 1.55;
+
+$navbar-bg: #ffffff;
+$navbar-fg: #1a1a1a;
+$navbar-hl: $link-color;
+$footer-bg: #ffffff;
+
+$code-block-bg: #f7f7f7;
+$code-block-border-left: false;
+$code-color: #1a1a1a;
+$border-radius: 4px;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid #eee; font-family: $font-family-sans-serif; }
+.navbar-brand, .navbar-title { font-weight: 600; }
+.nav-footer { border-top: 1px solid #eee; font-family: $font-family-sans-serif; font-size: 0.8rem; }
+
+h1, h2, h3, h4 { letter-spacing: -0.01em; }
+.title { font-size: 2.2rem; }
+
+/* Code then figure, close together, with a quiet caption */
+div.sourceCode { border: none; margin-bottom: 0.4rem; }
+pre code { font-size: 0.78rem; }
+.cell-output-display { margin-top: 0.2rem; }
+figure figcaption, .figure-caption { font-family: $font-family-sans-serif; font-size: 0.8rem; color: #666; text-align: center; }
+
+/* Margin notes */
+.column-margin, .margin-aside { font-size: 0.8rem; line-height: 1.4; color: #555; font-family: $font-family-sans-serif; }
+
+/* Listings */
+.quarto-listing-default .listing-title { font-family: $font-family-sans-serif; }
+.listing-date, .listing-reading-time { font-family: $font-family-sans-serif; color: #777; }
