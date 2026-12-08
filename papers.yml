@@ -1,19 +1,32 @@
-# One entry per paper, newest first. Every field except title is optional.
-# TODO(James): replace these placeholder entries with your real papers.
-- title: "Placeholder: Title of Your Most Recent Paper"
-  authors: "A. Coauthor, **J. McCarthy**, B. Coauthor"
-  venue: "Conference or Journal Name"
+# One entry per paper; the page sorts them by year, newest first.
+# Every field except title is optional. Put **double asterisks** around your name.
+# TODO(James): write a two to four sentence plain-language description for each.
+# BibTeX files live in papers/<key>.bib.
+- title: "Conditional Risk-Averse Constrained Reinforcement Learning"
+  authors: "**J. McCarthy**, R. Marinescu, E. M. Daly, I. Dusparic"
+  venue: "Transactions on Machine Learning Research (TMLR)"
   year: 2026
-  description: >
-    Two to four plain-language sentences on what the paper does and why it
-    matters. Written for a curious reader, not a reviewer.
-  pdf: "#"
-  arxiv: "#"
-  code: "#"
-- title: "Placeholder: An Earlier Paper"
-  authors: "**J. McCarthy**, C. Coauthor"
-  venue: "Workshop Name"
-  year: 2024
-  description: >
-    A short summary of the main idea and result.
-  pdf: "#"
+  description: ""
+  bibtex: papers/mccarthy2026conditional.bib
+- title: "Optimistic Exploration for Risk-Averse Constrained Reinforcement Learning"
+  authors: "**J. McCarthy**, R. Marinescu, E. Daly, I. Dusparic"
+  venue: "arXiv preprint"
+  year: 2025
+  description: ""
+  arxiv: https://arxiv.org/abs/2507.08793
+  pdf: https://arxiv.org/pdf/2507.08793
+  bibtex: papers/mccarthy2025optimistic.bib
+- title: "Iterative Reward Shaping Using Human Feedback for Correcting Reward Misspecification"
+  authors: "J. Gajcin, **J. McCarthy**, R. Nair, R. Marinescu, E. Daly, I. Dusparic"
+  venue: "European Conference on Artificial Intelligence (ECAI)"
+  year: 2023
+  description: ""
+  bibtex: papers/gajcin2023iterative.bib
+- title: "Boolean Decision Rules for Reinforcement Learning Policy Summarisation"
+  authors: "**J. McCarthy**, R. Nair, E. Daly, R. Marinescu, I. Dusparic"
+  venue: "arXiv preprint"
+  year: 2022
+  description: ""
+  arxiv: https://arxiv.org/abs/2207.08651
+  pdf: https://arxiv.org/pdf/2207.08651
+  bibtex: papers/mccarthy2022boolean.bib

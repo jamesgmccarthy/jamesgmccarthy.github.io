@@ -7,9 +7,9 @@ about:
   image-shape: round
   image-width: 12em
   links:
-    - icon: envelope
-      text: Email
-      href: mailto:you@example.com   # TODO(James): public email address
+    # - icon: envelope              # TODO(James): uncomment and add a public email
+    #   text: Email
+    #   href: mailto:you@example.com
     - icon: github
       text: GitHub
       href: https://github.com/jamesgmccarthy

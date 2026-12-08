@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - cv.pdf
+    - papers/*.bib
 
 execute:
   # Notebooks are never re-run on GitHub: the outputs saved in each
