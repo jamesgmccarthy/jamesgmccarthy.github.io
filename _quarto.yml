@@ -1,10 +1,12 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - cv.pdf
 
 execute:
-  # Code is run on your own machine; the results are saved in _freeze/
-  # so the GitHub build never needs Python.
+  # Notebooks are never re-run on GitHub: the outputs saved in each
+  # .ipynb are what gets published.
   freeze: auto
 
 website:

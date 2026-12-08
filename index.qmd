@@ -1,5 +1,24 @@
 ---
 title: "James McCarthy"
+subtitle: "Researcher"   # TODO(James): your role / affiliation
+image: assets/photo.png  # TODO(James): replace with your photo (square works best)
+about:
+  template: trestles
+  image-shape: round
+  image-width: 12em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:you@example.com   # TODO(James): public email address
+    - icon: github
+      text: GitHub
+      href: https://github.com/jamesgmccarthy
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=G62Eg0gAAAAJ
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/   # TODO(James): your LinkedIn URL
 listing:
   id: recent-posts
   contents: blog/posts
@@ -14,8 +33,6 @@ listing:
 I'm a researcher working on *[your field]*. This is where I keep my
 [papers](papers.qmd), my [CV](cv.qmd) and occasional [notes](blog/index.qmd)
 on what I'm working on.
-
-[Email](mailto:you@example.com){.home-links} · [GitHub](https://github.com/jamesgmccarthy) · [Google Scholar](#) · [ORCID](#)
 
 ## Recent posts
 
